@@ -25,17 +25,13 @@
   <!-- Background -->
   <rect class="bg" width="1280" height="880"/>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <!-- EXTERIOR WALLS (double-line glass facade)   -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <g id="exterior">
     <rect class="ext-wall" x="40" y="40" width="1200" height="800"/>
     <rect class="glass" x="48" y="48" width="1184" height="784"/>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <!-- STRUCTURAL COLUMNS                          -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <g id="columns">
     <!-- Perimeter columns -->
     <rect class="column" x="56" y="56" width="8" height="8"/>
@@ -65,9 +61,7 @@
     <rect class="column" x="1056" y="624" width="8" height="8"/>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <!-- INTERIOR WALLS                              -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <g id="walls">
 
     <!-- West wing divider -->
@@ -123,9 +117,7 @@
     <!-- Corridor door openings (gaps in walls represented by white rects over lines) -->
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <!-- DOORS                                       -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <g id="doors">
     <!-- North offices -->
     <use href="#door-r" x="380" y="204" width="20" height="20"/>
@@ -160,9 +152,7 @@
     <use href="#door-l" x="632" y="520" width="20" height="20"/>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
-  <!-- STAIRS & ELEVATORS                          -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
+  <!-- STAIRS AND ELEVATORS                          -->
   <g id="circulation">
     <!-- Stairs -->
     <g class="furniture" transform="translate(560,340)">
@@ -174,7 +164,7 @@
       <line x1="0" y1="50" x2="72" y2="50"/>
       <line x1="0" y1="60" x2="72" y2="60"/>
       <polyline points="0,0 36,-12 72,0"/>
-      <text class="label label-sm" x="16" y="78" text-anchor="middle">‘</text>
+      <text class="label label-sm" x="36" y="78" text-anchor="middle">UP</text>
     </g>
 
     <!-- Elevator 1 -->
@@ -186,11 +176,9 @@
     <text class="label label-sm" x="692" y="458" text-anchor="middle">E2</text>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
-  <!-- FURNITURE  NORTH OFFICES                   -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
+  <!-- FURNITURE - NORTH OFFICES                   -->
 
-  <!-- Büro 1: 2 clusters of 6 desks -->
+  <!-- Bï¿½ro 1: 2 clusters of 6 desks -->
   <g id="buero-1" class="furniture">
     <!-- Cluster A -->
     <g transform="translate(300,80)">
@@ -212,7 +200,7 @@
     </g>
   </g>
 
-  <!-- Büro 2: 2 clusters of 4 desks -->
+  <!-- Bï¿½ro 2: 2 clusters of 4 desks -->
   <g id="buero-2" class="furniture">
     <g transform="translate(560,90)">
       <rect x="0" y="0" width="28" height="16"/><rect x="36" y="0" width="28" height="16"/>
@@ -224,7 +212,7 @@
     </g>
   </g>
 
-  <!-- Büro 3: 1 desk + round table -->
+  <!-- Bï¿½ro 3: 1 desk + round table -->
   <g id="buero-3" class="furniture">
     <rect x="748" y="100" width="32" height="18"/>
     <circle cx="810" cy="150" r="22"/>
@@ -232,7 +220,7 @@
     <circle cx="832" cy="162" r="5"/><circle cx="788" cy="162" r="5"/>
   </g>
 
-  <!-- Büro 4: 4-desk cluster + round table -->
+  <!-- Bï¿½ro 4: 4-desk cluster + round table -->
   <g id="buero-4" class="furniture">
     <g transform="translate(884,90)">
       <rect x="0" y="0" width="28" height="16"/><rect x="36" y="0" width="28" height="16"/>
@@ -242,13 +230,13 @@
     <circle cx="950" cy="136" r="4"/><circle cx="966" cy="152" r="4"/><circle cx="934" cy="152" r="4"/>
   </g>
 
-  <!-- Büro 5: executive desk -->
+  <!-- Bï¿½ro 5: executive desk -->
   <g id="buero-5" class="furniture">
     <rect x="1000" y="100" width="52" height="28"/>
     <path d="M1026,136 a6,6 0 0,1 0,8"/><path d="M1050,136 a6,6 0 0,1 0,8"/>
   </g>
 
-  <!-- Büro 6 & 7: desk + round table -->
+  <!-- Buero 6 and 7: desk + round table -->
   <g id="buero-6" class="furniture">
     <rect x="1100" y="80" width="32" height="18"/>
     <circle cx="1150" cy="130" r="16"/>
@@ -260,15 +248,13 @@
     <circle cx="1150" cy="250" r="4"/><circle cx="1164" cy="266" r="4"/>
   </g>
 
-  <!-- Büro 8: single desk -->
+  <!-- Bï¿½ro 8: single desk -->
   <g id="buero-8" class="furniture">
     <rect x="1100" y="380" width="32" height="18"/>
     <path d="M1116,404 a6,6 0 0,1 0,8"/><path d="M1140,404 a6,6 0 0,1 0,8"/>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
-  <!-- FURNITURE  WEST WING                       -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
+  <!-- FURNITURE - WEST WING                       -->
 
   <!-- Lounge: 4 round tables -->
   <g id="lounge" class="furniture">
@@ -287,12 +273,12 @@
     </g>
   </g>
 
-  <!-- Teeküche -->
+  <!-- Teekï¿½che -->
   <g id="teekueche" class="furniture">
     <rect x="140" y="420" width="100" height="12"/>
     <rect x="140" y="440" width="100" height="12"/>
     <circle cx="220" cy="470" r="8"/>
-    <text class="label label-sm" x="190" y="500" text-anchor="middle">Ë</text>
+    <text class="label label-sm" x="190" y="500" text-anchor="middle">ï¿½</text>
   </g>
 
   <!-- Serverraum -->
@@ -308,11 +294,9 @@
     <path d="M236,664 a6,6 0 0,1 0,8"/><path d="M260,664 a6,6 0 0,1 0,8"/>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
-  <!-- FURNITURE  SOUTH OFFICES                   -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
+  <!-- FURNITURE - SOUTH OFFICES                   -->
 
-  <!-- Büro 9: 2 clusters of 6 -->
+  <!-- Bï¿½ro 9: 2 clusters of 6 -->
   <g id="buero-9" class="furniture">
     <g transform="translate(300,660)">
       <rect x="0" y="0" width="28" height="16"/><rect x="36" y="0" width="28" height="16"/>
@@ -326,7 +310,7 @@
     </g>
   </g>
 
-  <!-- Büro 10: 6 desks -->
+  <!-- Bï¿½ro 10: 6 desks -->
   <g id="buero-10" class="furniture">
     <g transform="translate(450,680)">
       <rect x="0" y="0" width="28" height="16"/><rect x="36" y="0" width="28" height="16"/>
@@ -346,7 +330,7 @@
     <circle cx="600" cy="800" r="4"/>
   </g>
 
-  <!-- Büro 11: L-shaped desk -->
+  <!-- Bï¿½ro 11: L-shaped desk -->
   <g id="buero-11" class="furniture">
     <path d="M690,680 L730,680 L730,720 L710,720 L710,700 L690,700 Z"/>
     <path d="M706,724 a6,6 0 0,1 0,8"/>
@@ -364,7 +348,7 @@
     <circle cx="840" cy="800" r="4"/><circle cx="870" cy="800" r="4"/>
   </g>
 
-  <!-- Büro 12: 6 desks -->
+  <!-- Bï¿½ro 12: 6 desks -->
   <g id="buero-12" class="furniture">
     <g transform="translate(960,680)">
       <rect x="0" y="0" width="28" height="16"/><rect x="36" y="0" width="28" height="16"/>
@@ -373,30 +357,28 @@
     </g>
   </g>
 
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <!-- ROOM LABELS                                 -->
-  <!-- PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP -->
   <g id="labels">
-    <text class="label" x="400" y="200" text-anchor="middle">Büro 1</text>
-    <text class="label" x="628" y="200" text-anchor="middle">Büro 2</text>
-    <text class="label" x="792" y="200" text-anchor="middle">Büro 3</text>
-    <text class="label" x="924" y="200" text-anchor="middle">Büro 4</text>
-    <text class="label" x="1024" y="200" text-anchor="middle">Büro 5</text>
-    <text class="label" x="1152" y="120" text-anchor="middle">Büro 6</text>
-    <text class="label" x="1152" y="260" text-anchor="middle">Büro 7</text>
-    <text class="label" x="1152" y="420" text-anchor="middle">Büro 8</text>
+    <text class="label" x="400" y="200" text-anchor="middle">Bï¿½ro 1</text>
+    <text class="label" x="628" y="200" text-anchor="middle">Bï¿½ro 2</text>
+    <text class="label" x="792" y="200" text-anchor="middle">Bï¿½ro 3</text>
+    <text class="label" x="924" y="200" text-anchor="middle">Bï¿½ro 4</text>
+    <text class="label" x="1024" y="200" text-anchor="middle">Bï¿½ro 5</text>
+    <text class="label" x="1152" y="120" text-anchor="middle">Bï¿½ro 6</text>
+    <text class="label" x="1152" y="260" text-anchor="middle">Bï¿½ro 7</text>
+    <text class="label" x="1152" y="420" text-anchor="middle">Bï¿½ro 8</text>
 
     <text class="label" x="152" y="220" text-anchor="middle">Lounge</text>
-    <text class="label" x="190" y="480" text-anchor="middle">Teeküche</text>
+    <text class="label" x="190" y="480" text-anchor="middle">Teekï¿½che</text>
     <text class="label" x="120" y="720" text-anchor="middle">Serverraum</text>
     <text class="label" x="232" y="780" text-anchor="middle">Ruhe</text>
 
-    <text class="label" x="344" y="780" text-anchor="middle">Büro 9</text>
-    <text class="label" x="480" y="780" text-anchor="middle">Büro 10</text>
+    <text class="label" x="344" y="780" text-anchor="middle">Bï¿½ro 9</text>
+    <text class="label" x="480" y="780" text-anchor="middle">Bï¿½ro 10</text>
     <text class="label" x="600" y="780" text-anchor="middle">Konferenzraum 1</text>
-    <text class="label" x="710" y="780" text-anchor="middle">Büro 11</text>
+    <text class="label" x="710" y="780" text-anchor="middle">Bï¿½ro 11</text>
     <text class="label" x="840" y="780" text-anchor="middle">Konferenzraum 2</text>
-    <text class="label" x="996" y="780" text-anchor="middle">Büro 12</text>
+    <text class="label" x="996" y="780" text-anchor="middle">Bï¿½ro 12</text>
 
     <text class="label" x="400" y="440" text-anchor="middle">Flur</text>
     <text class="label" x="652" y="440" text-anchor="middle">Wartebereich</text>
