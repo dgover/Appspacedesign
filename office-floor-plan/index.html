@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Floor Plan — Architectural</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+    h1 {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #666;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .canvas {
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      max-width: 100%;
+      overflow: auto;
+    }
+    .canvas img, .canvas object {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Grundriss — Büroetage</h1>
+  <div class="canvas">
+    <object data="floor-plan.svg" type="image/svg+xml" width="1280" height="880">
+      <img src="floor-plan.svg" alt="Office floor plan" />
+    </object>
+  </div>
+</body>
+</html>
