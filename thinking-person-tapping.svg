@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <style>
+    .ink {
+      stroke: #111;
+      stroke-width: 6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .thought {
+      fill: #a8cce6;
+    }
+    .hand-group {
+      transform-origin: 235px 295px;
+      animation: tapMouth 0.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+    @keyframes tapMouth {
+      0%, 100% { transform: rotate(0deg) translate(0, 0); }
+      30% { transform: rotate(-5deg) translate(-4px, -8px); }
+      50% { transform: rotate(2deg) translate(2px, 3px); }
+      65% { transform: rotate(-2.5deg) translate(-2px, -4px); }
+    }
+    .tap-pulse {
+      animation: pulse 0.6s ease-in-out infinite;
+      opacity: 0;
+    }
+    @keyframes pulse {
+      0%, 20%, 100% { opacity: 0; r: 3; }
+      40% { opacity: 0.4; r: 5; }
+      55% { opacity: 0.15; r: 4; }
+    }
+  </style>
+
+  <!-- Watercolor thought blob -->
+  <path class="thought" opacity="0.9" d="M148 72
+    C118 68, 98 92, 100 122
+    C102 148, 124 168, 152 164
+    C178 160, 198 138, 194 110
+    C190 86, 172 74, 148 72Z"/>
+  <ellipse class="thought" opacity="0.45" cx="162" cy="108" rx="22" ry="18"/>
+
+  <!-- Head — profile facing left -->
+  <path class="ink" d="M82 228
+    C72 192, 86 128, 132 96
+    C162 76, 200 84, 218 108
+    C232 128, 234 158, 224 184
+    C214 208, 190 226, 162 232
+    C138 236, 104 240, 88 228Z"/>
+
+  <!-- Nose -->
+  <path class="ink" stroke-width="5" d="M218 108 C228 118, 232 132, 226 146"/>
+
+  <!-- Neck -->
+  <path class="ink" d="M88 228 C100 252, 110 276, 116 300"/>
+
+  <!-- Torso line -->
+  <path class="ink" d="M116 300 C148 318, 196 324, 240 312"/>
+
+  <!-- Left arm (resting across chest) -->
+  <path class="ink" d="M196 318 C218 334, 238 348, 252 358"/>
+  <path class="ink" d="M252 358 C264 366, 272 374, 278 382"/>
+
+  <!-- Right arm + tapping hand -->
+  <g class="hand-group">
+    <path class="ink" d="M240 312 C254 328, 262 342, 264 358"/>
+    <path class="ink" d="M264 358 C258 374, 244 390, 222 400"/>
+    <path class="ink" d="M222 400 C204 408, 182 410, 164 402"/>
+    <!-- Index finger extended toward mouth -->
+    <path class="ink" d="M164 402 C148 394, 134 376, 126 352"/>
+    <path class="ink" d="M126 352 C120 334, 118 314, 122 296"/>
+    <!-- Curled fingers -->
+    <path class="ink" d="M164 402 C174 412, 188 416, 200 410"/>
+    <path class="ink" d="M200 410 C210 402, 214 388, 210 372"/>
+  </g>
+
+  <!-- Mouth -->
+  <path class="ink" stroke-width="4" d="M108 188 C114 196, 124 196, 130 188"/>
+
+  <!-- Tap indicator at lips -->
+  <circle class="tap-pulse" cx="119" cy="192" fill="#a8cce6" stroke="none"/>
+</svg>
