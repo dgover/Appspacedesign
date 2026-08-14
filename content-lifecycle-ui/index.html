@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Content Lifecycle — Policies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Content Lifecycle navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M10 17.5c2.2 2.8 4.4 4 6 4s3.8-1.2 6-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="16" cy="12" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Content Lifecycle</div>
+          <div class="brand-sub">Automation policies · AP-71205</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-view="policies">
+          <span class="nav-icon" aria-hidden="true">◇</span>
+          Policies
+        </button>
+        <button class="nav-item" data-view="active">
+          <span class="nav-icon" aria-hidden="true">◎</span>
+          Active Policies
+        </button>
+        <button class="nav-item" data-view="history">
+          <span class="nav-icon" aria-hidden="true">☰</span>
+          Execution History
+        </button>
+        <button class="nav-item" data-view="archived">
+          <span class="nav-icon" aria-hidden="true">▤</span>
+          Archived Content
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="scope-chip">
+          <span class="dot"></span>
+          Account · Contoso Intranet
+        </div>
+        <p class="hint">One policy list for every ProcessType. Rule configuration stays in the editor — not in the table.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="view-eyebrow">Configuration</p>
+          <h1 id="view-title">Policies</h1>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <section id="view-root" class="view-root" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Drawer / Modal host -->
+  <div id="overlay" class="overlay" hidden>
+    <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer-head">
+        <div>
+          <p class="eyebrow" id="drawer-eyebrow">Policy</p>
+          <h2 id="drawer-title">Create policy</h2>
+        </div>
+        <button class="icon-btn" id="drawer-close" aria-label="Close">✕</button>
+      </header>
+      <div class="drawer-body" id="drawer-body"></div>
+      <footer class="drawer-foot" id="drawer-foot"></footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
